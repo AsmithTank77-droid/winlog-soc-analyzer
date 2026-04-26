@@ -1,18 +1,14 @@
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.egg-info/
-dist/
-build/
-.env
-.venv
-venv/
-*.log
-*.json
-!sample_logs/*.json
-.idea/
-.vscode/
-*.swp
-*.swo
+*.py[cod]
+.pytest_cache/
+
+# Generated reports (output files, not source)
+demo_report.json
+demo_report.html
+report.json
+report.html
+
+# Sample log data — too large for git
+sample_logs/EVTX-ATTACK-SAMPLES/
+*.evtx
